@@ -1,4 +1,3 @@
-
 <?php
 session_start();
 include 'koneksi.php';
@@ -19,7 +18,7 @@ $sudah_mencari = false;
 if (isset($_GET['keyword'])) {
 
     $keyword = trim($_GET['keyword']);
-    $sudah_mencari = true;qq
+    $sudah_mencari = true;
 
     if ($keyword !== "") {
 
@@ -44,7 +43,6 @@ if (isset($_GET['keyword'])) {
             $hasil_cari[] = $row;
         }
     }
-
 }
 
 // =====================================
